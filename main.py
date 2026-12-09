@@ -22,6 +22,7 @@ def main():
     with open(out, "w", encoding="utf-8") as f:
         f.write(ENTRY)
     os.chmod(out, 0o644)
+    print(f"Wrote {len(ENTRY)} characters to {out}")
 
 
 if __name__ == "__main__":
