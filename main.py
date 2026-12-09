@@ -15,6 +15,8 @@ ENTRY = (
 
 
 def main():
+    if not 1 <= len(ENTRY) <= 140:
+        raise ValueError(f"entry is {len(ENTRY)} chars, gate is 1-140")
     out = os.path.join(os.environ.get("OUTPUT_DIR", "/output"), "entry.txt")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
